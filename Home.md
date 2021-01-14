@@ -587,6 +587,22 @@ Let me know if you have more tips to be included here.
 **Install New Software:** Select "Help" menu ⇒ Install New Software ⇒ In "Work With", pull down the select menu and choose a software site.
 Update: Select "Help" menu ⇒ Check for Updates ⇒.
 
+### Assignment
+
+Q:Explain JDK, JRE and JVM.
+
+Q:Why Java is platform independent?
+
+Q:Why java is not 100% Object-oriented?
+
+Q:List any five features of Java?
+
+Q:Which component is used to compile, debug and execute java program?
+
+Q:Which component is responsible to run java program?
+
+Q:What is use of interpreter?
+
 
 
 
