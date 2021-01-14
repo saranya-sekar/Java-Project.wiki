@@ -154,43 +154,64 @@ You need to RE-START CMD for the new setting to take effect!
 **To edit the PATH environment variable in Windows 10:**
 
 Launch "Control Panel" ⇒ (Optional) "System and Security" ⇒ "System" ⇒ Click "Advanced system settings" on the left pane.
+
 Switch to "Advanced" tab ⇒ Click "Environment Variables" button.
+
 Under "System Variables" (the bottom pane), scroll down to select variable "Path" ⇒ Click "Edit...".
+
 For Newer Windows 10:
+
 You shall see a TABLE listing all the existing PATH entries (if not, goto next step). Click "New" ⇒ Click "Browse" and navigate to your JDK's "bin" directory, i.e., "c:\Program Files\Java\jdk-15.0.{x}\bin", where {x} is your installation update number ⇒ Select "Move Up" to move this entry all the way to the TOP.
+
 For Older Windows 10 (Time to change your computer!):
 (CAUTION: Read this paragraph 3 times before doing this step! Don't push "Apply" or "OK" until you are 101% sure. There is no UNDO!!!)
 (To be SAFE, copy the content of the "Variable value" to Notepad before changing it!!!)
+
 In "Variable value" field, APPEND "c:\Program Files\Java\jdk-15.0.{x}\bin" (where {x} is your installation update number) IN FRONT of all the existing directories, followed by a semi-colon (;) to separate the JDK's bin directory from the rest of the existing directories. DO NOT DELETE any existing entries; otherwise, some existing applications may not run.
+
 Variable name  : PATH
 Variable value : c:\Program Files\Java\jdk-15.0.{x}\bin;[do not delete exiting entries...]
+
 Note: If you have started CMD, you need to re-start for the new environment settings to take effect.
 
 ### Step 4: Verify the JDK Installation
+
 Launch a CMD via one of the following means:
 
 Click "Search" button ⇒ Type "cmd" ⇒ Choose "Command Prompt", or
+
 Right-click "Start" button ⇒ run... ⇒ enter "cmd", or
+
 Click "Start" button ⇒ Windows System ⇒ Command Prompt
+
 Issue the following commands to verify your JDK installation:
 
 
 Issue the following commands to verify that JDK/JRE are properly installed and display their version:
+
 // Display the JDK version
+
 **javac -version**
 **javac 15.0.1**
 
 // Display the JRE version
+
 **java -version**
+
 java version "15.0.1" 2020-10-20
 Java(TM) SE Runtime Environment (build 15.0.1+9-18)
 Java HotSpot(TM) 64-Bit Server VM (build 15.0.1+9, mixed mode, sharing)
+
 ### Step 5: Write a Hello-World Java Program
+
 Create a directory to keep your works, e.g., "d:\myProject" or "c:\myProject". Do NOT save your works in "Desktop" or "Documents" as they are hard to locate. The directory name shall not contain blank or special characters. Use meaningful but short name as it is easier to type.
+
 Launch a programming text editor (such as TextPad, NotePad++, Sublime Text, Atom). Begin with a new file and enter the following source code. Save the file as "Hello.java", under your work directory (e.g., d:\myProject).
+
 `/*`
  `* First Java program to say Hello`
  `*/`
+
 `public class Hello {   // Save as "Hello.java" under "d:\myProject"`
    `public static void main(String[] args) {`
       `System.out.println("Hello, world!");`
@@ -199,33 +220,50 @@ Launch a programming text editor (such as TextPad, NotePad++, Sublime Text, Atom
 
 
 ### Step 6: Compile and Run the Hello-World Java Program
+
 ![JavaBasics_GettingStarted](C:\Users\Ultimate\Desktop\JavaBasics_GettingStarted.png)
+
 To compile the source code "Hello.java":
 
 Start a CMD Shell (Search ⇒ enter "cmd" ⇒ select "Command Prompt").
+
 Set the Current Drive to the drive where you saved your source file "Hello.java".
+
 If you use drive "c", skip this step.
+
 Else if you use drive "d", enter "d:" as follow:
+
 **d:**
 D:\xxx>
+
 Set the Current Working Directory to the directory that you saved your source file via the cd (Change Directory) command. For example, suppose that your source file is saved in directory "myProject".
+
 **cd \myProject**
 **D:\myProject>**
+
 Issue a dir (List Directory) command to confirm that your source file is present in the current directory.
 dir
+
 ......
 xx-xxx-xx  xx:xx PM               277 Hello.java
 ......
+
 Invoke the JDK compiler "javac" to compile the source code "Hello.java".
+
 **javac Hello.java**
+
 // If error message appears, correct your source code and re-compile
+
 The compilation is successful if the command prompt returns. Otherwise, error messages would be shown. Correct the errors in your source file and re-compile. Check "Common JDK Installation Errors", if you encounter problem compiling your program.
+
 The output of the compilation is a Java class called "Hello.class". Issue a dir (List Directory) command again to check for the output.
+
 dir
 ......
 xx-xxx-xx  xx:xx PM               416 Hello.class
 xx-xxx-xx  xx:xx PM               277 Hello.java
 ......
+
 To run the program, invoke the Java Runtime "java":
 
 **java Hello**
@@ -234,18 +272,25 @@ Hello, world!
 Everything that can possibly go wrong will go wrong: Read "JDK Installation Common Errors".
 
 ### Step 7: (For Advanced Users Only) JDK's Source Code
+
 Source code for JDK is provided and kept in "<JAVA_HOME>\lib\src.zip" (or "<JAVA_HOME>\src.zip" prior to JDK 9). I strongly recommend that you to go through some of the source files such as "String.java", "Math.java", and "Integer.java", under "java\lang", to learn how experts program.
 
 ## Source-Code Editors & IDEs for Java Programming
 
 ### 1  Eclipse IDE
+
 You need to first install Eclipse. Read "How to Install Eclipse".
+
 You can then proceed to write your first Java program. Read "Writing your first Java Program with Eclipse".
+
 Eclipse allow you to debug program graphically. Read "Debugging program in Eclipse".
 
 ### 2  NetBeans IDE
+
 You need to first install NetBeans. Read "How to Install NetBeans".
+
 You can then proceed to write your first Java program. Read "Writing your first Java program with NetBeans".
+
 NetBeans allow you to debug program graphically. Read "Debugging program in NetBeans".
 
 ### 3  Visual Studio (VS) Code IDE
@@ -261,16 +306,23 @@ NetBeans allow you to debug program graphically. Read "Debugging program in NetB
 ### 8 IntelliJ Idea (for Windows, macOS, Linux)
 
 ## **1.1  How to Install Eclipse on Windows**
+
 **Step 0:** **Install JDK**
+
 To use Eclipse for Java programming, you need to first install Java Development Kit (JDK). Read "How to Install JDK for Windows".
 
 **Step 1: Download**
-Download Eclipse from https://www.eclipse.org/downloads. Under "Get Eclipse IDE 2019-12" ⇒ Click "Download Packages". For beginners, choose the "Eclipse IDE for Java Developers" and "Windows 64-bit" (e.g., "eclipse-java-2019-12-R-win32-x86_64.zip" - about 201MB) ⇒ Download.
+
+Download Eclipse from https://www.eclipse.org/downloads. Under "Get Eclipse IDE 2019-12" ⇒ Click "Download Packages". For beginners, choose the "Eclipse 
+
+IDE for Java Developers" and "Windows 64-bit" (e.g., "eclipse-java-2019-12-R-win32-x86_64.zip" - about 201MB) ⇒ Download.
 
 **Step 2: Unzip**
+
 To install Eclipse, simply unzip the downloaded file into a directory of your choice (e.g., "c:\myProject").
 
-I prefer the zip version, because there is no need to run any installer. Moreover, you can simply delete the entire Eclipse directory when it is no longer needed (without running any un-installer). You are free to move or rename the directory. You can install (unzip) multiple copies of Eclipse in the same machine.
+I prefer the zip version, because there is no need to run any installer. Moreover, you can simply delete the entire Eclipse directory when it is no 
+longer needed (without running any un-installer). You are free to move or rename the directory. You can install (unzip) multiple copies of Eclipse in the same machine.
 
 ### How to Download & Install IntelliJ
 
@@ -281,50 +333,74 @@ I prefer the zip version, because there is no need to run any installer. Moreove
 **Step 0: Launch Eclipse**
 
 Launch Eclipse by running "eclipse.exe" from the Eclipse installed directory.
+
 Choose an appropriate directory for your workspace, i.e., where you would like to save your files (e.g., c:\myProject\eclipse for Windows) ⇒ Launch.
+
 If the "Welcome" screen shows up, close it by clicking the "close" button next to the "Welcome" title.
 
 **Step 1: Create a new Java Project**
 
 For each Java application, you need to create a project to keep all the source files, classes and relevant resources.
+
 To create a new Java project:
 
 Choose "File" menu ⇒ "New" ⇒ "Java project" (or "File" ⇒ "New" ⇒ "Project" ⇒ "Java project").
+
 The "New Java Project" dialog pops up.
+
 In "Project name", enter "FirstProject".
+
 Check "Use default location".
+
 In "JRE", select "Use default JRE (currently 'JDK15.0.x')". But make sure that your JDK is 1.8 and above.
+
 In "Project Layout", check "Use project folder as root for sources and class files".
+
 Push "Finish" button.
+
 In "Create module-info.java" dialog, Click "Don't Create". (Note: For easier version of Eclipse, you need to use the "Next" Button in the previous step, and uncheck "Create module-info.java file").
 
 **Step 2: Write a Hello-world Java Program**
 
 In the "Package Explorer" (left pane) ⇒ Right-click on "FirstProject" (or use the "File" menu) ⇒ New ⇒ Class.
+
 The "New Java Class" dialog pops up.
+
 In "Source folder", keep the "FirstProject".
+
 In "Package", delete the content if it is not empty.
+
 In "Name", enter "Hello".
+
 Check "public static void main(String[] args)".
+
 Don't change the rest.
+
 Push "Finish" button.
+
 The source file "Hello.java" opens on the editor panel (the center pane). Enter the following codes:
-public class Hello {
-   public static void main(String[] args) {
-      System.out.println("Hello, world!");
-   }
-}
+
+`public class Hello {`
+   `public static void main(String[] args) {`
+      `System.out.println("Hello, world!");`
+   `}`
+`}`
 
 **Step 3: Compile & Execute the Java Program**
 
 There is no need to compile the Java source file in Eclipse explicitly. It is because Eclipse performs the so-called incremental compilation, i.e., the Java statement is compiled as and when it is entered.
+
 To run the program, right-click anywhere on the source file "Hello.java" (or choose "Run" menu) ⇒ Run As ⇒ Java Application.
+
 The output "Hello, world!" appears on the Console panel (the bottom pane).
 
 **NOTES:**
 
 You should create a NEW Java project for EACH of your Java application.
-Nonetheless, Eclipse allows you to keep more than one programs in a project, which is handy for writing toy programs (such as your tutorial exercises). To run a particular program, open and right-click on the source file ⇒ Run As ⇒ Java Application.
+Nonetheless, Eclipse allows you to keep more than one programs in a project, which is handy for writing toy programs (such as your tutorial exercises). 
+
+To run a particular program, open and right-click on the source file ⇒ Run As ⇒ Java Application.
+
 Clicking the "Run" button (with a "Play" icon) runs the recently-run program (based on the previous configuration). Try clicking on the "down-arrow" besides the "Run" button.
 
 ###  Correcting Syntax Errors
@@ -334,7 +410,6 @@ Eclipse performs incremented compilation, as and when a source "line" is entered
 ![EclipseJavaSyntaxError](C:\Users\Ultimate\Desktop\EclipseJavaSyntaxError.png)
 
 You CANNOT RUN the program if there is any syntax error (marked by a RED CROSS before the filename). Correct all the syntax errors; and RUN the program.
-
 
 **HINTS:** In some cases, Eclipse shows a ORANGE LIGHT-BULB (for HINTS) next to the ERROR RED-CROSS (Line 5 in the above diagram). You can click on the LIGHT-BULB to get a list of HINTS to resolve this particular error, which may or may not work!
 
@@ -351,6 +426,7 @@ The following program computes and prints the factorial of n (=1*2*3*...*n). The
 `/** Compute the Factorial of n, where n=20.`
   `*    n! = 1*2*3*...*n`
   `*/`
+
 `public class Factorial {`
    `public static void main(String[] args) {`
       `int n = 20;          // To compute factorial of n`
@@ -364,17 +440,18 @@ The following program computes and prints the factorial of n (=1*2*3*...*n). The
       `System.out.println("The Factorial of " + n + " is " + factorial);`
    `}`
 `}`
+
 Let's use the graphic debugger to debug the program.
 
 **Step 1: Set an Initial Breakpoint**
 
-[EclipseJavaDebugSetBreakpoint](C:\Users\Ultimate\Desktop\EclipseJavaDebugSetBreakpoint.png)
+![EclipseJavaDebugSetBreakpoint](C:\Users\Ultimate\Desktop\EclipseJavaDebugSetBreakpoint.png)
 
 A breakpoint suspends program execution for you to examine the internal states (e.g., value of variables) of the program. Before starting the debugger, you need to set at least one breakpoint to suspend the execution inside the program. Set a breakpoint at main() method by double-clicking on the left-margin of the line containing main(). A blue circle appears in the left-margin indicating a breakpoint is set at that line.
 
 **Step 2: Start Debugger**
 
-[EclipseJavaDebugStart](C:\Users\Ultimate\Desktop\EclipseJavaDebugStart.png)
+![EclipseJavaDebugStart](C:\Users\Ultimate\Desktop\EclipseJavaDebugStart.png)
 
 Right click anywhere on the source code (or from the "Run" menu) ⇒ "Debug As" ⇒ "Java Application" ⇒ choose "Yes" to switch into "Debug" perspective (A perspective is a particular arrangement of panels to suits a certain development task such as editing or debugging). The program begins execution but suspends its operation at the breakpoint, i.e., the main() method.
 
@@ -382,9 +459,9 @@ As illustrated in the following diagram, the highlighted line (also pointed to b
 
 **Step 3: Step-Over and Watch the Variables and Outputs**
 
-[EclipseJavaDebugVariables](C:\Users\Ultimate\Desktop\EclipseJavaDebugVariables.png)
+![EclipseJavaDebugVariables](C:\Users\Ultimate\Desktop\EclipseJavaDebugVariables.png)
 
-[EclipseJavaDebugToolbar](C:\Users\Ultimate\Desktop\EclipseJavaDebugToolbar.png)
+![EclipseJavaDebugToolbar](C:\Users\Ultimate\Desktop\EclipseJavaDebugToolbar.png)
 
 Click the "Step Over" button (or select "Step Over" from "Run" menu) to single-step thru your program. At each of the step, examine the value of the variables (in the "Variable" panel) and the outputs produced by your program (in the "Console" Panel), if any. You can also place your cursor at any variable to inspect the content of the variable.
 
@@ -412,7 +489,8 @@ Click the "Java" perspective icon on the upper-right corner to switch back to th
 
 **Step-Into and Step-Return:**
 
- To debug a method, you need to use "Step-Into" to step into the first statement of the method. ("Step-Over" runs the function in a single step without stepping through the statements within the function.) You could use "Step-Return" to return back to the caller, anywhere within the method. Alternatively, you could set a breakpoint inside a method.
+ To debug a method, you need to use "Step-Into" to step into the first statement of the method. ("Step-Over" runs the function in a single step without stepping through the statements within the function.) You could use "Step-Return" to return back to the caller, anywhere within the method. 
+Alternatively, you could set a breakpoint inside a method.
 
 Modify the Value of a Variable: You can modify the value of a variable by entering a new value in the "Variable" panel. This is handy for temporarily modifying the behavior of a program, without changing the source code.
 
@@ -457,16 +535,25 @@ Mouse Hover-over: In debug mode, you could configure to show the variable's valu
 **Comparing Two Files:** In "Package Explorer", select two files (hold the control key) ⇒ Right-click ⇒ Compare with.
 
 **Useful Eclipse Shortcut Keys:**
+
 F3: Goto the declaration of the highlighted variable/method.
+
 Ctrl-Shift-G: Search for ALL references of the highlighted variable/method in workspace.
+
 Ctrl-G: Search for the Declaration of a variable/method in workspace.
+
 Don't use Find (Ctrl-F), but use the above context-sensitive search.
+
 Ctrl-Shift-F: Format the source code.
+
 Ctrl-Shift-O: Organize imports.
+
 Alt-Shift-R: Rename. (Don't use Find/Replace.)
+
 Ctrl-Space: auto-complete.
 
 Package Explorer vs. Navigator: We usually use "Package Explorer" in programming, but it will not show you all the folders and files under the project. 
+
 On the other hand, "Navigator" is a file manager that shows the exact file structure of the project (similar to Windows Explorer). You can enable the Navigator by "Window" ⇒ Show view ⇒ Navigator.
 
 Spell Check: To enable spell check, select Window ⇒ Preferences ⇒ type "spell" in the filter ⇒ General ⇒ Editors ⇒ Text Editors ⇒ Spelling ⇒ Check "Enable spell checking". Also provide a "User defined dictionary" (with an initially empty text file).
