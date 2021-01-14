@@ -317,3 +317,385 @@ class Demonstration_47{
     }
 }
 ```
+
+## Practice questions
+
+### Practice 2.1
+
+```
+/* 
+One more simple Java Application. This application computes square root */
+//Edit SquareRoot.java
+
+	import java.lang.Math;
+	class SquareRoot{
+	public static void main (String args[ ]) {
+	double x = 45; // Variable declaration and initialization
+	double y;	 // Declaration of another variable
+	y = Math.sqrt(x);
+	System.out.println("Square root of "+ x +"=" + y);
+	}
+	}
+Is the compilation successful? What is the output?
+```
+
+### Practice 2.2
+
+```
+/* 
+Example java program without any class
+*/
+// Edit HelloNoClass.java
+		
+	public static void main (String args[ ] ) {
+		System.out.println( "Hello Classless Java!]);
+		}
+
+
+	Type following two commands to run the HelloNoClass.java Application:
+
+			javac HelloNoClass.java		// To compile
+			java   HelloNoClass		// To run the program
+
+Is the compilation successful? What is about the execution?
+```
+
+### Practice 2.3
+
+```
+/* 
+Application with more than one classes within same java file   
+*/
+//Edit PeopleApp.java                
+	class FirstClass { 
+	int idNo;
+	idNo = 555;
+		public static void print(  ) { 
+			System.out.println ( " First Class citizen"  + idNo );  
+		}
+	}
+
+	class SecondClass { 
+	int idNo;
+		idNo = 111;
+		public static void print(  ) {
+			System.out.println ( " Second Class citizen " + idNo) ;
+		}
+	}
+	public class PeopleApp {
+	FirstClass female;
+	SecondClass male;
+		public static void main( String args[ ] ) {
+			System.out.print("People from Java World");
+			female.print( );
+			male.print( );
+		}
+	}
+(This problem has a minor mistake. Identify the mistake and then write the correct code.)
+```
+
+### Practice 2.4
+
+```
+/* 
+Application with more than one class in separate java file   
+*/
+//Edit AnotherFirstClass.java                
+	class AnotherFirstClass { 
+	static int idNo = 777;
+		public static void print(  ) { 
+			System.out.println ( " First Class citizen"  + idNo );  
+		}
+	}
+	//Edit AnotherSecondClass.java
+	class AnotherSecondClass { 
+	static int idNo = 888;
+		public static void print(  ) {
+			System.out.println ( " Second Class citizen " + idNo) ;
+		}
+	}
+
+	//Edit AnotherPeopleApp.java
+
+	public class AnotherPeopleApp {
+		public static void main( String args[ ] ) {
+			AnotherFirstClass female = new AnotherFirstClass();
+			AnotherSecondClass male = new AnotherSecondClass();
+			System.out.print("People from Java World");
+			female.print( );
+			male.print( );
+		}
+}
+What is the output?
+```
+
+### Practice 2.5
+
+```
+/*
+This program passes inputs to the Application through command line arguments
+*/
+// CommnadLineInputTest.java
+
+class CommnadLineInputTest{ 
+public static void main(String args[ ] ) {
+	int count;
+	String aString;
+	count = args.length;
+		
+	System.out.println( "Number of arguments ="+ count);
+	
+	for(int i = 0; i < count; i++) {
+		aString = args[0];
+		System.out.println( "args["+i+"]"+"="+ aString);
+		}
+	    }
+	} 
+Type following two commands to run the CommandLineInputTest.java Application :
+	javac CommandLineInputTest.java				
+	java  CommandLineInputTest Kolkata Chennai Mumbai Delhi Goa
+
+What is the output?
+```
+
+### Practice 2.6
+
+```
+/* 
+This is a Java Application to read a number from the standard input * and display the number.
+*/
+// ReadNumber.java
+
+	import java.io.*;
+
+	class ReadNumber{
+		public static void main(String args[ ] ) {
+		Float number1 = new Float(0);
+		Float number2 = new Float(0);
+		
+	DataInputStream in = new DataInputStream(System.in);
+		String tempString;
+
+		System.out.print("Enter a number: ");
+		System.out.flush();
+	tempString = in.readLine();
+		number1  = Float.valueOf(tempString);
+
+		System.out.print("Enter another number: ");
+		System.out.flush();
+		tempString = in.readLine();
+		number2 = Float.valueOf(tempString);
+
+		System.out.println("Number 1: "+number1);
+	System.out.println("Number 2: "+number2);
+			
+	 }
+What is the output?
+```
+
+### Practice 2.7
+
+```
+/* while loop example */
+	class WhileDemo {
+	public static void main(String[] args){
+	int count = 1;
+	while (count < 11) {
+	System.out.println("Count is: " + count);
+	count++;
+}
+}
+}
+
+What is the output?
+```
+
+### Practice 2.8
+
+```
+/* DoWhile loop example */
+	class DoWhileDemo {
+	public static void main(String[] args){
+	int count = 1;
+	do {
+	System.out.println("Count is: " + count);
+	count++;
+	} while (count <= 11);
+	}
+	}
+
+
+What is the output?
+```
+
+### Practice 2.9
+
+```
+/* while loop example */
+	class WhileDemo {
+	public static void main(String[] args){
+	int count = 1;
+	while (count < 11) {
+	System.out.println("Count is: " + count);
+	count++;
+}
+}
+}
+
+What is the output?
+```
+
+### Practice 2.10
+
+```
+/* For loop example */
+	class ForDemo {
+	public static void main(String[] args){
+	for(int i=1; i<11; i++){
+	System.out.println("Count is: " + i);
+	}
+	}
+	}
+
+What is the output?
+```
+
+### Practice 2.9
+
+```
+/* Loop  example with continue */
+	class Continue {
+	public static void main(String args[]) {
+	for(int i=0; i<10; i++) {
+	System.out.print(i + " ");
+	if (i%2 == 0) continue;
+	System.out.println("");
+	}
+	}
+	}
+
+
+What is the output?
+```
+
+### Practice 2.11
+
+```
+/* Loop example with break*/
+	class BreakLoop {
+	public static void main(String args[]) {
+	for(int i=0; i<100; i++) {
+	if(i == 10) break; // terminate loop if i is 10
+	System.out.println("i: " + i);
+	}
+	System.out.println("Loop complete.");
+	}
+	}
+
+what is the output?
+```
+
+### Practice 2.12
+
+```
+/* Test for primes */
+	class FindPrime {
+	public static void main(String args[]) {
+	int num;
+	boolean isPrime = true;
+	num = 14;
+	for(int i=2; i <= num/2; i++) {
+	if((num % i) == 0) {
+	isPrime = false;
+	break;
+	}
+	}
+	if(isPrime) System.out.println("Prime");
+	else System.out.println("Not Prime");
+	}
+	}
+what is the output?
+```
+
+### Practice 2.13
+
+```
+/* Menu selection using do-while and switch-case */
+	class Menu {
+	public static void main(String args[]) throws java.io.IOException {
+	char choice;
+	do {
+	System.out.println("Help on:");
+	System.out.println(" 1. if");
+	System.out.println(" 2. switch");
+	System.out.println(" 3. while");
+	System.out.println(" 4. do-while");
+	System.out.println(" 5. for\n");
+	System.out.println("Choose one:");
+	choice = (char) System.in.read();
+	} while( choice < '1' || choice > '5');
+
+	System.out.println("\n");
+	switch(choice) {
+	case '1':
+	System.out.println("The if:\n");
+	System.out.println("if(condition) statement;");
+	System.out.println("else statement;");
+	break;
+	case '2':
+	System.out.println("The switch:\n");
+	System.out.println("switch(expression) {");
+	System.out.println(" case constant:");
+	System.out.println(" statement sequence");
+	System.out.println(" break;");
+	System.out.println(" // ...");
+	System.out.println("}");
+	break;
+	case '3':
+	System.out.println("The while:\n");
+	System.out.println("while(condition) statement;");
+	break;
+	case '4':
+	System.out.println("The do-while:\n");
+	System.out.println("do {");
+	System.out.println(" statement;");
+	System.out.println("} while (condition);");
+	break;
+	case '5':
+	System.out.println("The for:\n");
+	System.out.print("for(init; condition; iteration)");
+	System.out.println(" statement;");
+	break;
+	}
+	}
+	}
+
+what is the output?
+```
+
+### Practice 2.14
+
+```
+/* Example of recursion */
+	class Recursion {
+	public static void main(String args[]) {
+	myMethod(10); // pass positive integer
+	}
+
+	void myMethod( int counter)
+	{
+	if(counter == 0)
+	return;
+	else
+	{
+	System.out.println("hello" + counter);
+	myMethod(--counter);
+	System.out.println(""+counter);
+	return;
+	}
+	}
+	}
+
+
+what is the output?
+```
