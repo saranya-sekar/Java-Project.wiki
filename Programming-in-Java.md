@@ -699,3 +699,33 @@ what is the output?
 
 what is the output?
 ```
+### Assignment
+
+```
+Q:Write java program to calculate the Square of a number.
+
+Q:Write java program to add two numbers, take input as command line argument.
+
+Q:Write java program to multiply two numbers, numbers should be taken from standard input.
+
+Q:Write Java program to read the three integers a, b and c from the keyboard and then print the largest value read.
+
+Q:Write a Java Application to read the name of a student (studentName), roll Number (rollNo) and marks (totalMarks) obtained. rollNo may be an alphanumeric string. Display the data as read..
+
+Q:Write Java program to calculate the perimeter and the area of the circle. The radius of the circle is taken as user input. Use to different functions to calculate the perimeter and area. Define the value of PI as class constant.
+
+Q:Write a program to check the number is even or odd. Input is taken from keyboard.
+
+Q:Write a program to find out the number of days in a month using switch-case. Month number and year is taken as input through keyboard.
+
+Q:Write java program to calculate the Sum of the square of first 10 integers.
+
+Q:Write java program to calculate the Factorial of a 10 (iteratively and recursively).
+
+Q:Write a program to calculate the grade of a student. There are five subjects. Marks in each subject are entered from keyboard. Assign grade based on the following rule:
+Total Marks >= 90 	Grade: Ex
+90 > Total Marks >= 80 	Grade: A
+80 > Total Marks >= 70 	Grade: B
+70 > Total Marks >= 60 	Grade: C
+60 > Total Marks  	Grade: F
+```
