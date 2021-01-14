@@ -108,3 +108,32 @@ OUTPUT:
 0 4 8 12 16 
 0 6 12 18 24
 ```
+
+### Illustration 2.4			 
+
+```
+// A Java program to demonstrate working of print() and println() together  
+// Edit Demonstration_41.java
+
+class Demonstration_41
+{
+    public static void main(String[] args) {
+    	int x=555;
+    	System.out.println("1. println ");
+    	System.out.println("2. println ");
+    	
+    	System.out.print("1. print ");
+		System.out.print("\n");
+    	System.out.print("2. print "+ "3. Print "+ " " +x);
+    }
+}
+```
+
+OUTPUT:
+
+```
+1. println 
+2. println 
+1. print 
+2. print 3. Print  555
+```
