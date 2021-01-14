@@ -574,8 +574,9 @@ Let me know if you have more tips to be included here.
 **Install New Software:** Select "Help" menu ⇒ Install New Software ⇒ In "Work With", pull down the select menu and choose a software site.
 Update: Select "Help" menu ⇒ Check for Updates ⇒.
 
-
-
+<p>
+    <img src="C:\Users\Ultimate\Desktop\JavaBasics_GettingStarted.png" width="220" height="240" />
+</p>
 
 
 
