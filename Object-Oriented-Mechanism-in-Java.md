@@ -348,7 +348,9 @@ public static void main(String arge[]){
 	System.out.println("Area Circle 2" + c2.area());
 }
 }
+
 ## OUTPUT:
+
 Circumference Circle 131.4159
 Area Circle 175.0
 Circumference Circle 262.8318
@@ -399,6 +401,7 @@ public static void main(String arge[]){
 }
 
 ## OUTPUT:
+
 Circumference Circle 131.4159
 Area Circle 175.0
 Circumference Circle 231.4159
@@ -439,6 +442,7 @@ class Demonstration_310{
 }  
 
 ## OUTPUT:
+
 111 ankit java 0.0
 112 sumit java 6000.0
 Illustration 3.11 					
@@ -485,7 +489,9 @@ public static void main(String arge[]){
 	System.out.println("Area Circle 4" + c4.area());
 }
 }
+
 ## OUTPUT:
+
 Circumference Circle 131.4159
 Area Circle 175.0
 Circumference Circle 231.4159
@@ -515,6 +521,7 @@ public static void main(String args[]){
 }
 
 ## OUTPUT:
+
 hello n
 hello m
 
@@ -541,6 +548,7 @@ public static void main(String args[]){
 }
 
 ## OUTPUT:
+
 5
 hello a
 
@@ -595,6 +603,7 @@ public static void main(String arge[]){
 }
 
 ## OUTPUT:
+
 Circumference Circle 131.4159
 Area Circle 175.0
 Circumference Circle 231.4159
@@ -657,6 +666,7 @@ class Demonstration_61 {
 }
 
 ## OUTPUT:
+
 Contents of superOb:
 i and j: 10 20
 Contents of subOb:
@@ -718,6 +728,7 @@ class Demonstration_62a {
 }
 
 ## OUTPUT:
+
 Volume of mybox1 is 0.0
 Volume of mybox2 is 24.0
 Weight of mybox2 is 0.076
@@ -781,6 +792,7 @@ class Demonstration_62b {
 }
 
 ## OUTPUT:
+
 Volume of mybox1 is 3000.0
 Volume of mybox2 is 24.0
 Weight of mybox2 is 0.076
@@ -844,6 +856,7 @@ class Demonstration_63 {
 
 
 ## OUTPUT:
+
 Volume of weightbox is 105.0
 Weight of weightbox is 8.37
 Volume of the box is 105.0
@@ -898,6 +911,7 @@ class Demonstration_64 {
 }
 
 ## OUTPUT:
+
 Volume of mybox1 is 3000.0
 Weight of mybox1 is 34.3
 Volume of mybox2 is 24.0
@@ -978,10 +992,12 @@ class Demonstration_66 {
 
 
 ## OUTPUT:
+
 Meaon !
 Meow !
 Hello World !
-Illustration 3.22               		
+
+## Illustration 3.22               		
 
 /* Example of multilevel inheritance. */
 
@@ -1044,6 +1060,7 @@ class Demonstration_67 {
 }
 
 ## OUTPUT:
+
 Volume of shipment1 is 3000.0
 Weight of shipment1 is 10.0
 Shipping cost: $3.41
@@ -1076,8 +1093,10 @@ class Demonstration_68 {
 } 
 
 ## OUTPUT:
+
 Derived fun() is called
-Illustration 3.24               		
+
+## Illustration 3.24               		
 
 // An abstract class with constructor 
 
@@ -1100,6 +1119,7 @@ class Demonstration_69{
 } 
 
 ## OUTPUT:
+
 Base constructor is called
 Derived constructor is called
 Derived fun() is called
@@ -1127,7 +1147,8 @@ class Demonstration_610 {
 
 Derived constructor is called
 Derived fun() is called
-Illustration 3.26              		
+
+## Illustration 3.26              		
 
 // Final Class Inheritance � An Example
 
@@ -1297,7 +1318,8 @@ Note : It can be noted that the private and protected modifier can not be applie
 **Final:** Apart of these, there is another access modifier known in Java which is known as final. All methods and member elements may be overridden by default. In Java, one can declare that methods or member elements cannot be allowed to override by subclasses. For those method and member elements final key word can be specified. Like member elements and methods, classes also can be declared final and a final class cannot be sub classed.
 
 **Abstract :** Just as one can specify that a method can never be sub classed by marking it as final, one can indicate that a method must always be sub classed by using the abstract keyword in the method definition. When applied to a class, the abstract modifier indicates that the class has not been fully implemented and that it should not be instantiated. If applied to a member function declaration, the abstract modifier means that the function will be implemented in a subclass. Since the function has no implementation, the class cannot be instantiated, and must be declared as abstract .
-Illustration 3.31	
+
+## Illustration 3.31	
 	
 /* Example-1 of default access modifier */
 
@@ -1316,8 +1338,10 @@ class Demonstration_71 {
 } 
 
 ## OUTPUT:
+
 Hi! I am in Class A
-Illustration 3.32			
+
+## Illustration 3.32			
 
 /* Example-2 of default access modifier */
 
@@ -1339,6 +1363,7 @@ class Demonstration_72 {
 }
  
 ## OUTPUT:
+
 Hi! I am in Class A
 Illustration 3.33			
 
@@ -1368,7 +1393,8 @@ class Demonstration_73 {
 ## OUTPUT:
 
 Hi! I am in Class A
-Illustration 3.34			
+
+## Illustration 3.34			
 
 /* Example-4 of default access modifier */
 
@@ -1417,9 +1443,11 @@ class Demonstration_75 {
 
 
 ## OUTPUT:
+
 40
 Class A: Hello Java!
-Illustration 3.36		
+
+## Illustration 3.36		
 
 //Example-6 : Java program to illustrate  public modifier 
 
@@ -1485,9 +1513,11 @@ public class Demonstration_78 {
 }
 
 ## OUTPUT:
+
 Class B:100
 Class A: Hello Java!40
-Illustration 3.39			
+
+## Illustration 3.39			
 
 /* Example-3: Private access modifier */
 
@@ -1508,6 +1538,7 @@ public class Demonstration_79 {
 }
 
 ## Illustration 3.40			
+
 /* Example 1: protected modifier  */
 
 //Save by A.java in a sub-directory pack1
@@ -1534,6 +1565,7 @@ class Demonstration_710  {
 }
 
 ## OUTPUT:
+
 Class A: Hello Java!555
 Class A: Hello Java!555
 
