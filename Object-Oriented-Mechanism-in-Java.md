@@ -319,7 +319,7 @@ X1 = 15 Y1 = 20
 X2=15 Y2 = 20
 Distance = 14.142135623730951
 
-Illustration 3.8					//constructor//
+## Illustration 3.8					//constructor//
 
 // A Java program to demonstrate working of constructor in Java 
 
@@ -348,7 +348,7 @@ public static void main(String arge[]){
 	System.out.println("Area Circle 2" + c2.area());
 }
 }
-OUTPUT:
+## OUTPUT:
 Circumference Circle 131.4159
 Area Circle 175.0
 Circumference Circle 262.8318
@@ -397,7 +397,8 @@ public static void main(String arge[]){
 	System.out.println("Area Circle 4" + c4.area());
 }
 }
-OUTPUT:
+
+## OUTPUT:
 Circumference Circle 131.4159
 Area Circle 175.0
 Circumference Circle 231.4159
@@ -436,7 +437,8 @@ class Demonstration_310{
 	s2.display();  
 }
 }  
-OUTPUT:
+
+## OUTPUT:
 111 ankit java 0.0
 112 sumit java 6000.0
 Illustration 3.11 					
@@ -483,7 +485,7 @@ public static void main(String arge[]){
 	System.out.println("Area Circle 4" + c4.area());
 }
 }
-OUTPUT:
+## OUTPUT:
 Circumference Circle 131.4159
 Area Circle 175.0
 Circumference Circle 231.4159
@@ -492,7 +494,8 @@ Circumference Circle 331.4159
 Area Circle 375.0
 Circumference Circle 46.28318
 Area Circle 43.0
-Illustration 3.12 					
+
+## Illustration 3.12 					
 
 // Program to demonstrate use of this: to invoke current class method
 // Edit Demonstration_312.java
@@ -511,10 +514,11 @@ public static void main(String args[]){
 }
 }
 
-OUTPUT:
+## OUTPUT:
 hello n
 hello m
-Illustration 3.13 				
+
+## Illustration 3.13 				
 
 /* Special use of this keyword: No object creation to invoke method
 */
@@ -535,10 +539,12 @@ public static void main(String args[]){
 	A a=new A();  
 }
 }
-OUTPUT:
+
+## OUTPUT:
 5
 hello a
-Illustration 3.14					
+
+## Illustration 3.14					
 
 /* Demontration of constructor Overloading */
 // Edit Demonstration_314.java
@@ -587,7 +593,8 @@ public static void main(String arge[]){
 	System.out.println("Area Circle 4" + c4.area());
 }
 }
-OUTPUT:
+
+## OUTPUT:
 Circumference Circle 131.4159
 Area Circle 175.0
 Circumference Circle 231.4159
@@ -599,7 +606,7 @@ Area Circle 43.0
 Inheritance
 When encapsulation is the first mechanism in Object Oriented Programming, the second fundamental Object Oriented mechanism is inheritance. This allows descendants of a class to inherit all of its member elements and methods from its ancestors as well as creates its own. These descendants are known as subclasses. A class�s immediate parent is called its super class. In Java, a special key word extends is used to implement this mechanism. Following is the example to illustrate this.
 
-Illustration 3.15                		// Example of Inheritance in Java //
+## Illustration 3.15                		// Example of Inheritance in Java //
 
 /* A simple example of inheritance. */
 
@@ -649,7 +656,7 @@ class Demonstration_61 {
 	}
 }
 
-OUTPUT:
+## OUTPUT:
 Contents of superOb:
 i and j: 10 20
 Contents of subOb:
@@ -657,7 +664,8 @@ i and j: 7 8
 k: 9
 Sum of i, j and k in subOb:
 i+j+k: 24
-Illustration 3.16               		
+
+## Illustration 3.16               		
 
 /* Inheritance example: initializing through constructor */
 class Box {
@@ -709,11 +717,12 @@ class Demonstration_62a {
 	}
 }
 
-OUTPUT:
+## OUTPUT:
 Volume of mybox1 is 0.0
 Volume of mybox2 is 24.0
 Weight of mybox2 is 0.076
-Illustration 3.17                
+
+## Illustration 3.17                
 
 /* Inheritance example: initializing through constructor */
 class Box {
@@ -771,11 +780,12 @@ class Demonstration_62b {
 	}
 }
 
-OUTPUT:
+## OUTPUT:
 Volume of mybox1 is 3000.0
 Volume of mybox2 is 24.0
 Weight of mybox2 is 0.076
-Illustration 3.18                		
+
+## Illustration 3.18                		
 
 /* Example of a superclass variable referring to a subclass Object*/
 
@@ -833,7 +843,7 @@ class Demonstration_63 {
 }
 
 
-OUTPUT:
+## OUTPUT:
 Volume of weightbox is 105.0
 Weight of weightbox is 8.37
 Volume of the box is 105.0
@@ -887,12 +897,13 @@ class Demonstration_64 {
 	}
 }
 
-OUTPUT:
+## OUTPUT:
 Volume of mybox1 is 3000.0
 Weight of mybox1 is 34.3
 Volume of mybox2 is 24.0
 Weight of mybox2 is 0.076
-Illustration 3.20               		
+
+## Illustration 3.20               		
 
 /* Example of super to overcome name hiding */
 
@@ -921,7 +932,8 @@ class Demonstration_65 {
 		subOb.show();
 	}
 }
-OUTPUT:
+
+## OUTPUT:
 i in superclass: 1
 i in subclass: 2
 Illustration 3.21              		
@@ -965,7 +977,7 @@ class Demonstration_66 {
 }
 
 
-OUTPUT:
+## OUTPUT:
 Meaon !
 Meow !
 Hello World !
@@ -1030,7 +1042,8 @@ class Demonstration_67 {
 		System.out.println("Shipping cost: $" + shipment2.cost);
 	}
 }
-OUTPUT:
+
+## OUTPUT:
 Volume of shipment1 is 3000.0
 Weight of shipment1 is 10.0
 Shipping cost: $3.41
@@ -1062,7 +1075,7 @@ class Demonstration_68 {
     } 
 } 
 
-OUTPUT:
+## OUTPUT:
 Derived fun() is called
 Illustration 3.24               		
 
@@ -1085,7 +1098,8 @@ class Demonstration_69{
        d.fun(); 
     } 
 } 
-OUTPUT:
+
+## OUTPUT:
 Base constructor is called
 Derived constructor is called
 Derived fun() is called
@@ -1108,7 +1122,9 @@ class Demonstration_610 {
         d.fun(); 
     } 
 } 
-OUTPUT:
+
+## OUTPUT:
+
 Derived constructor is called
 Derived fun() is called
 Illustration 3.26              		
@@ -1132,7 +1148,7 @@ final class Demonstration_611 {
 }
 
 
-Illustration 3.27               		
+## Illustration 3.27               		
 
 // An abstract class without any abstract method 
 
@@ -1151,7 +1167,9 @@ class Demonstration_610 {
         d.fun(); 
     } 
 } 
-OUTPUT:
+
+## OUTPUT:
+
 Final fun() is called
 Illustration 3.28               		
 
@@ -1171,10 +1189,11 @@ class Demonstration_612b {
        b.fun(); 
     } 
 }
-Polymorphism in Java
+
+## Polymorphism in Java
 Another fundamental object oriented mechanism in Java is the polymorphism. Java allows polymorphism on methods. Polymorphism, meaning one object many shapes, is a simple concept that allows a method to have multiple implementations. This is also known as method overloading. Following is the Illustration 3.29 to illustrate the idea of polymorphism .
 
-Illustration 3.29			// Polymorphism concept //
+## Illustration 3.29			// Polymorphism concept //
 
 class Point {
 		int x,y;
@@ -1225,7 +1244,9 @@ class Point {
 		System.out.println ( "Distance from P3 to P4= "+ d1);
 		}
     }
-OUTPUT:
+
+## OUTPUT:
+
 Distance from P2 to Origin = 11.18034
 Distance from P2 to P1 = 7.2111025
 Distance from P3 to P4= 7.615773
@@ -1234,7 +1255,7 @@ In the above example, we have seen, how the same method can be implemented in di
 Dynamic Method Dispatch
 Method can be called dynamically in Java. Whenever, a method is called on an object reference, the declared type of the object reference is checked at compile time to make sure that the method exists in the declared class. At run time, the object reference could be referring to an instance of some subclass of the declared reference type. This is illustrated in Illustration 3.30.
 
-Illustration 3.30			// Method resolution during execution //
+## Illustration 3.30			// Method resolution during execution //
 	
 class A {
 	void callMe (  ) {
@@ -1252,7 +1273,9 @@ public class Who {
 		a.callMe (   );
 	}
 }
-OUTPUT:
+
+## OUTPUT:
+
 I am from B
 In the above mentioned Illustration 3.30, we declared the variable to be of type A, then stored a reference to an object of class B in it. Now, when we call the methodcallMe( ) on a, the Java run time notices that the reference is actually an instance of B, so it calls B� s callMe( ) method instead of A�s.
 
@@ -1271,9 +1294,9 @@ Protected : Member elements and methods marked protected can be used only from i
 
 Note : It can be noted that the private and protected modifier can not be applied to classes.
 
-Final: Apart of these, there is another access modifier known in Java which is known as final. All methods and member elements may be overridden by default. In Java, one can declare that methods or member elements cannot be allowed to override by subclasses. For those method and member elements final key word can be specified. Like member elements and methods, classes also can be declared final and a final class cannot be sub classed.
+**Final:** Apart of these, there is another access modifier known in Java which is known as final. All methods and member elements may be overridden by default. In Java, one can declare that methods or member elements cannot be allowed to override by subclasses. For those method and member elements final key word can be specified. Like member elements and methods, classes also can be declared final and a final class cannot be sub classed.
 
-Abstract : Just as one can specify that a method can never be sub classed by marking it as final, one can indicate that a method must always be sub classed by using the abstract keyword in the method definition. When applied to a class, the abstract modifier indicates that the class has not been fully implemented and that it should not be instantiated. If applied to a member function declaration, the abstract modifier means that the function will be implemented in a subclass. Since the function has no implementation, the class cannot be instantiated, and must be declared as abstract .
+**Abstract :** Just as one can specify that a method can never be sub classed by marking it as final, one can indicate that a method must always be sub classed by using the abstract keyword in the method definition. When applied to a class, the abstract modifier indicates that the class has not been fully implemented and that it should not be instantiated. If applied to a member function declaration, the abstract modifier means that the function will be implemented in a subclass. Since the function has no implementation, the class cannot be instantiated, and must be declared as abstract .
 Illustration 3.31	
 	
 /* Example-1 of default access modifier */
@@ -1291,7 +1314,8 @@ class Demonstration_71 {
 		 obj.msg();          
    }  
 } 
-OUTPUT:
+
+## OUTPUT:
 Hi! I am in Class A
 Illustration 3.32			
 
@@ -1312,8 +1336,9 @@ class Demonstration_72 {
 		 A obj = new A();      
 		 obj.msg();          
    }  
-} 
-OUTPUT:
+}
+ 
+## OUTPUT:
 Hi! I am in Class A
 Illustration 3.33			
 
@@ -1339,7 +1364,9 @@ class Demonstration_73 {
 		 obj.msg();          
    }  
 }  
-OUTPUT:
+
+## OUTPUT:
+
 Hi! I am in Class A
 Illustration 3.34			
 
@@ -1369,7 +1396,7 @@ class Demonstration_74 {
 
 Note: Run the main class Demonstration_74 from pack2 �
 
-Illustration 3.35			
+## Illustration 3.35			
 	
 /* Example-5 of public access modifier */
 
@@ -1389,7 +1416,7 @@ class Demonstration_75 {
 }
 
 
-OUTPUT:
+## OUTPUT:
 40
 Class A: Hello Java!
 Illustration 3.36		
@@ -1416,7 +1443,7 @@ class Demonstration_76  {
       } 
 }
 
-Illustration 3.37			
+## Illustration 3.37			
 	
 /* Example-1 : Private access modifier */
 
@@ -1435,7 +1462,7 @@ public class Demonstration_77 {
 	}
 }
 
-Illustration 3.38			
+## Illustration 3.38			
 	
 /* Example-2: Private access modifier */
 
@@ -1457,7 +1484,7 @@ public class Demonstration_78 {
 	}
 }
 
-OUTPUT:
+## OUTPUT:
 Class B:100
 Class A: Hello Java!40
 Illustration 3.39			
@@ -1479,7 +1506,8 @@ public class Demonstration_79 {
 		A obj = new A(); //Compile Time Error
 	}
 }
-Illustration 3.40			
+
+## Illustration 3.40			
 /* Example 1: protected modifier  */
 
 //Save by A.java in a sub-directory pack1
@@ -1505,10 +1533,11 @@ class Demonstration_710  {
 	}
 }
 
-OUTPUT:
+## OUTPUT:
 Class A: Hello Java!555
 Class A: Hello Java!555
-Illustration 3.41			
+
+## Illustration 3.41			
 
 /* Example 2: protected access specifier*/
 
@@ -1535,10 +1564,12 @@ public static void main(String args[]){
     System.out.println("Class B: Hello Java!" +obj.rollNo);
 }
 }
-OUTPUT:
+
+## OUTPUT:
 Class A: Hello Java!555
 Class B: Hello Java!555
-Illustration 3.42			
+
+## Illustration 3.42			
 
 //Example-3: Java program to illustrate protected modifier
  
@@ -1566,9 +1597,11 @@ class Demonstration_712 extends A  {
    }   
 }
 
-OUTPUT:
+## OUTPUT:
+
 NPTEL
-Illustration 3.43			
+
+## Illustration 3.43			
 
 //Example-4: Java program to illustrate protected modifier
  
@@ -1596,7 +1629,7 @@ class Demonstration_712 extends A {
    }   
 }
 
-Illustration 3.44			
+## Illustration 3.44			
 
 /* Simple example of access modifier. In a class hierarchy, private members remain private to their class. 
 This program contains an error and will not compile. */
@@ -1632,7 +1665,7 @@ class Demonstration_714{
 	}
 }
 
-Illustration 3.45			
+## Illustration 3.45			
 
 /* Another example of access modifier with public, private and protected data */
 
@@ -1704,14 +1737,16 @@ public class Demonstration_715 extends BaseClass {
 	}
 }
 
-OUTPUT:
+## OUTPUT:
 Value of x is : 10
 Value of x is : 20
 Value of z is : 10
 Value of z is : 30
 Value of x is : 10
 Value of x is : 20
-Illustration 3.46			
+
+## Illustration 3.46			
+
 /* Example of method-overiding */
 
 class A{ 
@@ -1753,14 +1788,15 @@ public class Demonstration_716 extends A{
        }  
     }  
 
-OUTPUT:
+## OUTPUT:
+
 Class Main: Welcome!
 Static method and variable
 In general, each instance of a class has its own copy of any member variables. However, it is possible to designate a member variable as belonging to the class itself independent of any object of that class. Such member variables are called static members and are declared with the static key word. These are often work as global variable about the instances of a class. Likewise, methods can also be declared as static. Such static methods then can be used outside of the context of any instances.
 
 In order to initialize static variable, one may declare a static block which gets executed exactly once, when the class is first loaded. The following is a complete listing in order to understand static modifier.
 
-Illustration 3.47			// Static extent of a variable or method //
+## Illustration 3.47			// Static extent of a variable or method //
 
 public class Demo{
    public static void main(String args[]){
@@ -1787,7 +1823,9 @@ public static void showData(){
     System.out.println("Value of b = "+b);
    }
 }
-OUTPUT:
+
+## OUTPUT:
+
 Value of b = 0
 Value of b = 1
 Value of b = 2
@@ -1806,7 +1844,7 @@ public class Demonstration_51{
 		}
 	}
 }
-OUTPUT:
+## OUTPUT:
 Printing first 10 odd numbers
 1 3 5 7 9 11 13 15 17 19
 Illustration 3.49			
@@ -1822,10 +1860,13 @@ public class Demonstration_52{
 		} while (count < 11);
 	}
 }
-OUTPUT:
+
+## OUTPUT:
+
 Printing first 10 even numbers
 2 4 6 8 10 12 14 16 18 20
-Illustration 3.50			
+
+## Illustration 3.50			
 
 /* For loop example */
 class Demonstration_53{
@@ -1836,7 +1877,7 @@ class Demonstration_53{
 	}
 }
 
-OUTPUT:
+## OUTPUT:
 Count is: 1
 Count is: 2
 Count is: 3
@@ -1847,7 +1888,8 @@ Count is: 7
 Count is: 8
 Count is: 9
 Count is: 10
-Illustration 3.51			
+
+## Illustration 3.51			
 
 /* Loop  example with continue */
 public class Demonstration_54{
@@ -1859,13 +1901,16 @@ public class Demonstration_54{
 		}
 	}
 }
-OUTPUT:
+
+## OUTPUT:
+
 0 1
 2 3
 4 5
 6 7
 8 9
-Illustration 3.52			
+
+## Illustration 3.52			
 
 /* Loop example with break*/
 class Demonstration_55{
@@ -1877,7 +1922,9 @@ class Demonstration_55{
 		System.out.println("Loop complete.");
 	}
 }
-OUTPUT:
+
+## OUTPUT:
+
 i: 1
 i: 2
 i: 3
@@ -1888,7 +1935,8 @@ i: 7
 i: 8
 i: 9
 Loop complete.
-Illustration 3.53			
+
+## Illustration 3.53			
 
 /* Test for primes */
 class Demonstration_56{
@@ -1906,7 +1954,8 @@ class Demonstration_56{
 		else System.out.println("Not Prime");
 	}
 }
-Illustration 3.54		
+
+## Illustration 3.54		
 
 /* Menu selection using do-while and switch-case */
 class Demonstration_57{
@@ -1957,7 +2006,8 @@ class Demonstration_57{
 		}
 	}
 }
-Illustration 3.55			
+
+## Illustration 3.55			
 
 /* A variable declared inside pair of brackets �{� and �}� in a method has scope withing the brackets only.*/
 public class Demonstration_58
@@ -1978,9 +2028,10 @@ public class Demonstration_58
     } 
 } 
 
-OUTPUT:
+## OUTPUT:
 10
-Illustration 3.56			
+
+## Illustration 3.56			
 
 class Demonstration_59
 { 
@@ -1995,12 +2046,15 @@ class Demonstration_59
         //System.out.println(x); 
     } 
 } 
-OUTPUT:
+
+## OUTPUT:
+
 0
 1
 2
 3
-Illustration 3.57			
+
+## Illustration 3.57			
 
 // Above program after correcting the error 
 class Demonstration_510
@@ -2015,13 +2069,15 @@ class Demonstration_510
        System.out.println(x); 
     } 
 }
-OUTPUT:
+
+## OUTPUT:
 0
 1
 2
 3
 4
-Illustration 3.58			
+
+## Illustration 3.58			
 
 // Another example of scope of variable in a block� 
 
@@ -2038,10 +2094,12 @@ class Demonstration_511 {
 		System.out.println("x is " + x); 
 	}
 }
-OUTPUT:
+## OUTPUT:
+
 x and y: 10 20
 x is 40
-Illustration 3.59			
+
+## Illustration 3.59			
 
 // Example of static  variable  
 
@@ -2084,12 +2142,14 @@ public class Circle{
     }
 }
 
-OUTPUT:
+## OUTPUT:
+
 c1#1
 c2#2
 c3#3
 c1#3 c2# 3 c3#3
-Illustration 3.60			
+
+## Illustration 3.60			
 
 // Example of static  method  
 // A class method and instance method
@@ -2131,7 +2191,7 @@ public class Circle{
 	}
 }
 
-Illustration 3.61			
+## Illustration 3.61			
 
 // Example of factorial calculation
   
@@ -2150,7 +2210,8 @@ public class RecursiveFactorial{
        System.out.println("Factorial of "+ x.n + ": " + x.factorial(x.n));
    }  
 }
-Illustration 3.62			
+
+## Illustration 3.62			
 
 // Example of Fibonacci sequence
 
@@ -2172,7 +2233,8 @@ class RecursiveFibonacci {
      }
    }  
 } 
-Illustration 3.63		
+
+## Illustration 3.63		
 
 // Example of GCD Calculation
 public class RecursiveGCD {
@@ -2193,7 +2255,7 @@ public class RecursiveGCD {
     }
 }
 
-Illustration 3.64			
+## Illustration 3.64			
 
 /* Example of recursion : Practic 1 */
 class Demonstration_517{
@@ -2216,7 +2278,8 @@ class Demonstration_517{
 
 	
 }
-OUTPUT:
+
+## OUTPUT:
 Hello 10
 Hello 9
 Hello 8
@@ -2237,7 +2300,8 @@ Hello 1
 7
 8
 9
-Illustration 3.65			
+
+## Illustration 3.65			
 
 /* Example of recursion : Practic 2 */
 
@@ -2255,14 +2319,16 @@ public class Demonstration_518{
         p();  
    }  
 }
-OUTPUT:
+
+## OUTPUT:
 Hello 1
 Hello 2
 Hello 3
 Hello 4
 Hello 5
-Practice questions
-Practice 3.1
+
+## Practice questions
+###Practice 3.1
 /* A program that uses simple Point class. Call this file PointDemo.java */
 	class Point {
 	int x;
@@ -2286,7 +2352,7 @@ Practice 3.1
 	}
 
 Is the compilation successful? What is the output?
-Practice 3.2
+### Practice 3.2
 	/* Encapsulation: Defining a class with method */
 	class Point
 	{
@@ -2314,7 +2380,7 @@ Practice 3.2
 Is the compilation successful? What is about the execution?
 
 
-Practice 3.3
+### Practice 3.3
 /* Encapsulation: Defining a class with method with parameter */
 	class Point
 	{
@@ -2339,7 +2405,7 @@ Practice 3.3
 	}
 
 (This problem has a minor mistake. Identify the mistake and then write the correct code.)
-Practice 3.4
+### Practice 3.4
 /* Encapsulation: declare more than one object of a class */
 	class Point
 	{
@@ -2374,7 +2440,7 @@ Practice 3.4
 	}
 
 What is the output?
-Practice 3.5
+### Practice 3.5
 /* Example of constructors. (one default and one parameterized constructor) */
 	public class Cube {
 	int length;
@@ -2398,7 +2464,7 @@ Practice 3.5
 	}
 
 What is the output?
-Practice 3.6
+### Practice 3.6
 /* Example of a cube class containing 2 constructors. (one default and one parameterized constructor) */
 	public class Cube1 {
 	int length;
@@ -2434,7 +2500,8 @@ Practice 3.6
 	}
 
 What is the output?
-Practice 3.7
+
+### Practice 3.7
 /* Automatic initialization - concept of constructor */
 	class Point () {
 	int x, y;
@@ -2456,7 +2523,8 @@ Practice 3.7
 	}
 	}
 What is the output?
-Practice 3.8
+
+### Practice 3.8
 /* Automatic initialization - concept of constructor */
 	class Point ()  {
 	int x, y;
@@ -2478,7 +2546,8 @@ Practice 3.8
 	}
 	}
 What is the output?
-Practice 3.9
+
+### Practice 3.9
 /* Automatic initialization � more than one constructor */
 	class Point ()  {
 	int x, y;
@@ -2509,7 +2578,8 @@ Practice 3.9
 
 
 What is the output?
-Practice 3.10
+
+### Practice 3.10
 /* Passing objects as parameter */
 	class Test {
 	int a,b;
@@ -2537,7 +2607,7 @@ Practice 3.10
 
 
 What is the output?
-Practice 3.11
+### Practice 3.11
 /* Returning an object */
 	class Test {
 	int a;
@@ -2563,7 +2633,8 @@ Practice 3.11
 	}
 	}
 What is the output?
-Practice 3.12
+
+### Practice 3.12
 /* Example of access modifier */
 	class BaseClass {
 	public int x = 10;
@@ -2635,7 +2706,8 @@ Practice 3.12
 	}
 	}
 what is the output?
-Practice 3.13
+
+### Practice 3.13
 /* The following program, ArrayDemo, creates an array of integers, puts some values in it, and prints each value to standard output. */
 	class ArrayDemo {
 	public static void main(String[] args) {
@@ -2667,7 +2739,8 @@ Practice 3.13
 	}
 
 what is the output?
-Practice 3.14
+
+### Practice 3.14
 /* Another array example */
 	class ArrayDemo {
 	public static void main(String[] args) {
@@ -2680,7 +2753,8 @@ Practice 3.14
 	}
 	}
 what is the output?
-Practice 3.15
+
+### Practice 3.15
 /* Average an array of values */
 	class Average {
 	public static void main(String args[]) {
@@ -2694,7 +2768,8 @@ Practice 3.15
 	}
 
 what is the output?
-Practice 3.16
+
+### Practice 3.16
 /* Demonstrate a two-dimensional array */
 	class TwoDArray {
 	public static void main(String args[]) {
@@ -2713,7 +2788,8 @@ Practice 3.16
 	}
 	}
 what is the output?
-Practice 3.17
+
+### Practice 3.17
 /* Example of 2D Array:  Manually allocate differing size second dimensions. */
 	class TestTwoDimArrays {
 	static int [][] myArray = new int[3][]; // initialize # of rows
@@ -2730,7 +2806,8 @@ Practice 3.17
 
 	private static void fillArray(int row, int col) {
 	for( int i=0; iwhat is the output?
-Practice 3.18
+
+### Practice 3.18
 /* Example Multidimentional Array */
 	class MultiDimArrayDemo {
 	public static void main(String[] args) {
@@ -2741,7 +2818,8 @@ Practice 3.18
 	}
 
 what is the output?
-Practice 3.19
+
+### Practice 3.19
 /* The following program, ArrayCopyDemo, declares an array of char elements, spelling the word "decaffeinated". It uses arraycopy to copy a subsequence of array components into a second array */
 	class ArrayCopyDemo {
 	public static void main(String[] args) {
@@ -2754,7 +2832,8 @@ Practice 3.19
 	}
 
 what is the output?
-Practice 3.20
+
+### Practice 3.20
 /* Example ArrayList */
 	import java.util.*;
 
@@ -2808,7 +2887,7 @@ Practice 3.20
 	}
 	}
 what is the output?
-Practice 3.21
+### Practice 3.21
 	/* Example: convert an ArrayList into array */
 	import java.util.*;
 
@@ -2827,7 +2906,7 @@ Practice 3.21
 	int sum = 0;
 	// sum the array
 	for(int i=0; iwhat is the output?
-Practice 3.22
+### Practice 3.22
 /* Example LinkList */
 	import java.util.*;
 
@@ -2878,7 +2957,7 @@ Practice 3.22
 	}
 
 what is the output?
-Practice 3.23
+### Practice 3.23
 /* Example Vector */
 	//java.util.Vector and java.util.Enumeration;
 	import java.util.*;
@@ -2908,7 +2987,7 @@ Practice 3.23
 	}
 
 what is the output?
-Practice 3.24
+### Practice 3.24
 /* Example Stack class */
 	import java.util.*;
 
@@ -2928,7 +3007,7 @@ Practice 3.24
 	}
 
 what is the output?
-Practice 3.25
+### Practice 3.25
 /* Implement Stack in Java */
 	import java.io.*;
 	import java.util.*;
@@ -2966,7 +3045,7 @@ Practice 3.25
 	}
 
 what is the output?
-Practice 3.26
+### Practice 3.26
 /* Example queue */
 	import java.util.Iterator;
 	import java.util.LinkedList;
@@ -2996,7 +3075,7 @@ Practice 3.26
 	}
 
 what is the output?
-Practice 3.27
+### Practice 3.27
 /* Implement Queue in Java */
 	import java.io.*;
 	import java.util.*;
@@ -3043,7 +3122,8 @@ Practice 3.27
 	}
 	}
 what is the output?
-Practice 3.28
+
+### Practice 3.28
 /* String operation example */
 	public class stringmethod{
 	public static void main(String[] args){
@@ -3096,7 +3176,7 @@ Practice 3.28
 	}
 	}
 what is the output?
-Practice 3.29
+### Practice 3.29
 /* Simple version of bubble sort */
 
 public class bubbleSort{
@@ -3121,7 +3201,8 @@ public class bubbleSort{
 
 	
 what is the output?
-Practice 3.30
+
+### Practice 3.30
 
 /* Simple version of bidirectional bubble sort */
     public class BidirectionalBubbleSort{
@@ -3151,7 +3232,8 @@ Practice 3.30
 	} 
 	} 	
 what is the output?
-Practice 3.31
+
+### Practice 3.31
 /* Simple version of bidirectional insertion sort */
 
 public class InsertionSort{ 	
@@ -3173,7 +3255,8 @@ public class InsertionSort{
 	}
 
 what is the output?
-Practice 3.32
+
+### Practice 3.32
 /* Simple version of bidirectional merge sort */
 
 public class mergeSort{ 	
@@ -3212,7 +3295,8 @@ public class mergeSort{
 
 	
 what is the output?
-Practice 3.33
+
+### Practice 3.33
 /* Selection sort as a method of array */
 
 class ArraySel
@@ -3276,7 +3360,8 @@ class ArraySel
 
 	
 what is the output?
-Practice 3.34
+
+### Practice 3.34
 /* Quick sort as method of array */
 
 class ArrayIns { 	
@@ -3331,7 +3416,8 @@ public ArrayIns(int max) // constructor
 
 	
 what is the output?
-Practice 3.35
+
+### Practice 3.35
 /* Sorting array of objects using insertion sort */
 
 class Person { 	
@@ -3403,7 +3489,8 @@ class ObjectSortApp {
 
 	
 what is the output?
-Practice 3.36
+
+### Practice 3.36
 /* This example shows how to sort elements of Java ArrayList in descending order using comparator and reverseOrder method of Collections class. */
  
 import java.util.ArrayList;
@@ -3428,7 +3515,8 @@ public class SortArrayListInDescendingOrderExample {
 		}
 
 what is the output?
-Practice 3.37
+
+###Practice 3.37
 /* Example of binary search in sorted array */
 public class BinarySearch {    
 	 public static final int NOT_FOUND = -1; 
@@ -3463,7 +3551,8 @@ public class BinarySearch {
 
 	
 what is the output?
-Practice 3.38
+
+### Practice 3.38
 /* Binary search in ArrayList */
 
 /*   Perform Binary Search on Java ArrayList Example
@@ -3496,7 +3585,8 @@ public class BinarySearchArrayListExample {
 
 	
 what is the output?
-Practice 3.39
+
+### Practice 3.39
 /* Example of Binary Search Tree */
 
 class Node {     
@@ -3612,7 +3702,8 @@ class Node {
 
 	
 what is the output?
-Practice 3.40
+
+### Practice 3.40
 /* Method overloading. */
 
 	class OverloadDemo {
@@ -3652,7 +3743,8 @@ Practice 3.40
 
 	
 what is the output?
-Practice 3.41
+
+### Practice 3.41
 /* Constructor overloading */
 	public class Cube {
 	int length;
@@ -3700,7 +3792,8 @@ Practice 3.41
 
 	
 what is the output?
-Practice 3.42
+
+### Practice 3.42
 /* A simple example of inheritance. */
 
 	// Create a superclass.
@@ -3750,7 +3843,8 @@ Practice 3.42
 
 	
 what is the output?
-Practice 3.43
+
+### Practice 3.43
 /* Inheritance example: initializing through constructor */
 	class Box {
 	double width;
@@ -3801,7 +3895,8 @@ Practice 3.43
 
 	
 what is the output?
-Practice 3.44
+
+### Practice 3.44
 /* Inheritance example: initializing through constructor */
 	class Box {
 	double width;
@@ -3852,7 +3947,8 @@ Practice 3.44
 
 	
 what is the output?
-Practice 3.45
+
+### Practice 3.45
 /* Example of a superclass variable referring to a subclass Object*/
 
 	class Box {
@@ -3909,7 +4005,8 @@ Practice 3.45
 
 	
 what is the output?
-Practice 3.46
+
+### Practice 3.46
 /* Simple example of access modifier. In a class hierarchy, private members remain private to their class. This program contains an error and will not compile. */
 
 	// Create a superclass.
@@ -3943,7 +4040,9 @@ Practice 3.46
 
 	
 what is the output?
-Practice 3.47
+
+### Practice 3.47
+
 /* Another example of access modifier with public, private and protected data */
 
 	class BaseClass {
@@ -4014,7 +4113,8 @@ Practice 3.47
 }
 
 what is the output?
-Practice 3.48
+
+### Practice 3.48
 /* Sinple example of super concept */
 
 	// A complete implementation of BoxWeight.
@@ -4065,7 +4165,9 @@ Practice 3.48
 
 
 what is the output?
-Practice 3.49
+
+### Practice 3.49
+
 /* Example of super to overcome name hiding */
 
 	class A {
@@ -4096,8 +4198,11 @@ Practice 3.49
 
 
 what is the output?
-Practice 3.50
+
+### Practice 3.50
+
 /* Code sharing through super concept */
+
 
 	class Cat {
 	void speak() {
@@ -4136,7 +4241,8 @@ Practice 3.50
 	}
 
 what is the output?
-Practice 3.51
+
+### Practice 3.51
 /* Example of multilevel inheritance. */
 
 	// Start with Box.
@@ -4196,7 +4302,9 @@ Practice 3.51
 	}
 
 what is the output?
-Practice 3.52
+
+###Practice 3.52
+
 /* Polymorphism and Overriding concept */
 
 	//base class
@@ -4246,7 +4354,9 @@ Practice 3.52
 	}
 
 what is the output?
-Practice 3.53
+
+### Practice 3.53
+
 /* Using run-time polymorphism. */
 
 	class Figure {
@@ -4305,7 +4415,7 @@ Practice 3.53
 
 
 what is the output?
-Assignment
+### Assignment
 Q:
 Read at most 10 names of students and store them into an array of String nameOfStudents[10]. Sort the names into the lexicographic order. Display the sorted list of names.
 Q:
